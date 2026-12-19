@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="paisa_payment_screen_label">Paisa Daily payment tracking</string>
+  <string name="paisa_payment_screen_description">Reads the payment success screen in UPI and bank apps, so payments are tracked even when no SMS or notification is sent. It works only inside those apps, never reads passwords or PINs, and nothing leaves your phone.</string>
+</resources>

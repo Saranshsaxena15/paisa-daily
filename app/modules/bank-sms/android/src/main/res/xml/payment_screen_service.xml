@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+  android:accessibilityEventTypes="typeWindowStateChanged|typeWindowContentChanged"
+  android:accessibilityFeedbackType="feedbackGeneric"
+  android:canRetrieveWindowContent="true"
+  android:description="@string/paisa_payment_screen_description"
+  android:notificationTimeout="300"
+  android:packageNames="com.google.android.apps.nbu.paisa.user,com.phonepe.app,net.one97.paytm,in.org.npci.upiapp,in.amazon.mShop.android.shopping,com.dreamplug.androidapp,com.mobikwik_new,com.myairtelapp,money.super.payments,com.snapwork.hdfc,com.csam.icici.bank.imobile,com.sbi.lotusintouch,com.axis.mobile,com.msf.kbank.mobile,com.bankofbaroda.mconnect,com.idfcfirstbank.optimus,com.fampay.in,com.slice,com.jupiter.money,com.navi.android" />
